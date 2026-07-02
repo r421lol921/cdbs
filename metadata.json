@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Faundry.buzz",
+  "description": "A notes taking app with a UI identical to mobile Telegram to share links and notes with myself.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
